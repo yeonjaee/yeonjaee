@@ -20,8 +20,7 @@
 - Other Tools: Git, Docker, AWS
 -->
 ## 📊 Contribution Graph
-
-![Contribution Graph](https://github-readme-streak-stats.herokuapp.com/?user=yeonjaee&theme=radical)
+[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=yeonjaee&theme=tokyonight)](https://git.io/streak-stats)
 
 <!-- ## 💻 Top Languages -->
 
